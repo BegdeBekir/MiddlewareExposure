@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "middlewareexposure"
+version = "1.0.0"
+description = "Audit the Java application servers, management endpoints and message brokers behind internal applications — Tomcat, JBoss / WildFly, WebLogic, GlassFish, WebSphere, Spring Boot Actuator, Jolokia, Java RMI, RabbitMQ, ActiveMQ, MQTT, Kafka, ZooKeeper, NATS, Solr, Hadoop YARN, Spark and Flink — for open management interfaces, unauthenticated brokers and the classic deserialization / RCE versions, with handshakes and read-only requests."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "middleware", "tomcat", "ghostcat", "weblogic", "jboss", "actuator", "activemq", "kafka"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/MiddlewareExposure"
+Issues = "https://github.com/BegdeBekir/MiddlewareExposure/issues"
+
+[project.scripts]
+middlewareexposure = "middlewareexposure.cli:main"
+
+[tool.setuptools]
+packages = ["middlewareexposure"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
