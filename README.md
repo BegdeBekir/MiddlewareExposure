@@ -4,6 +4,10 @@
 
 **Audit the Java application servers, management endpoints and message brokers behind internal applications — Tomcat, JBoss / WildFly, WebLogic, GlassFish, WebSphere, Spring Boot Actuator, Jolokia, Java RMI, RabbitMQ, ActiveMQ, MQTT, Kafka, ZooKeeper, NATS, Solr, Hadoop YARN, Spark and Flink — for open management interfaces, unauthenticated brokers and the classic deserialization / RCE versions, with handshakes and read-only requests.**
 
+![MiddlewareExposure — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 **Binary protocols** (picked by port or by the service name from a port scan):
 
 | Port | Protocol | What is learned |

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1225" height="708" viewBox="0 0 1225 708" role="img" aria-label="middlewareexposure — network lab (Samba AD + services)">
+<rect width="1225" height="708" rx="10" fill="#0d1117"/>
+<rect width="1225" height="30" rx="10" fill="#161b22"/><rect y="20" width="1225" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="612" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">middlewareexposure — network lab (Samba AD + services)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">middlewareexposure --from scan.json</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">HOST        PORT   COMPONENT                    VERSION                  EXPOSURE                                                      DETAIL</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">----------  -----  ---------------------------  -----------------------  ------------------------------------------------------------  --------------…</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">10.77.0.20  1099   Java RMI registry                                     registry                                                      bound: jmxrmi,…</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">10.77.0.20  1883   MQTT broker                  mosquitto version 1.6.9  anonymous</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">10.77.0.20  4848   GlassFish / Payara           4.1                      admin console</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">10.77.0.20  5672   RabbitMQ                     3.8.9                    AMQP 0-9-1                                                    mechanisms PLA…</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">10.77.0.20  7001   WebLogic T3                  12.2.1.3.0               T3 open</tspan></text>
+<text x="20" y="215"><tspan fill="#484f58" font-style="italic">… 13 more row(s)</tspan></text>
+<text x="20" y="251"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET            FINDING</tspan></text>
+<text x="20" y="269"><tspan fill="#484f58">--------  ----------------  --------------------------------------------------------------------------------------------------------------</tspan></text>
+<text x="20" y="287"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  10.77.0.20:8009   Apache Tomcat 9.0.30: Ghostcat: AJP connector file read / inclusion (port 8009) (CVE-2020-1938)</tspan></text>
+<text x="20" y="305"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  10.77.0.20:8080   Spring Boot Actuator /heapdump exposed</tspan></text>
+<text x="20" y="323"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  10.77.0.20:8080   Spring Boot Actuator /jolokia exposed</tspan></text>
+<text x="20" y="341"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  10.77.0.20:8080   Jolokia JMX-HTTP bridge without authentication</tspan></text>
+<text x="20" y="359"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  10.77.0.20:8088   YARN ResourceManager REST API without authentication</tspan></text>
+<text x="20" y="377"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  10.77.0.20:8983   Apache Solr 8.2.0: Velocity template injection: RCE when the config API is reachable (CVE-2019-17558)</tspan></text>
+<text x="20" y="395"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  10.77.0.20:9080   JBoss JMX console without authentication</tspan></text>
+<text x="20" y="413"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  10.77.0.20:9080   JBoss JMXInvokerServlet reachable</tspan></text>
+<text x="20" y="431"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  10.77.0.20:61616  Apache ActiveMQ 5.15.9: OpenWire ClassInfo deserialization: unauthenticated RCE (CVE-2023-46604)</tspan></text>
+<text x="20" y="449"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:1099   Java RMI registry reachable</tspan></text>
+<text x="20" y="467"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:1883   MQTT broker accepts anonymous clients</tspan></text>
+<text x="20" y="485"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:4848   GlassFish 4.1: path traversal (CVE-2017-1000028)</tspan></text>
+<text x="20" y="503"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:7001   Oracle WebLogic 12.2.1.3: Console authentication bypass (with CVE-2020-14883): unauthenticated RCE (CVE-2020-…</tspan></text>
+<text x="20" y="521"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:7001   WebLogic wls-wsat component exposed</tspan></text>
+<text x="20" y="539"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:8009   Tomcat AJP connector reachable without a secret</tspan></text>
+<text x="20" y="557"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:8080   Spring Boot Actuator /env exposed</tspan></text>
+<text x="20" y="575"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:8080   Spring Boot Actuator /shutdown exposed</tspan></text>
+<text x="20" y="593"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:8081   Apache Flink dashboard without authentication</tspan></text>
+<text x="20" y="611"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:8081   Apache Flink 1.11.2: REST API path traversal: unauthenticated file read (CVE-2020-17519)</tspan></text>
+<text x="20" y="629"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:8983   Apache Solr admin API without authentication</tspan></text>
+<text x="20" y="647"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:9092   Kafka without authentication</tspan></text>
+<text x="20" y="665"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.20:4848   GlassFish administration console reachable</tspan></text>
+<text x="20" y="683"><tspan fill="#484f58" font-style="italic">… 9 more finding(s)</tspan></text>
+</g>
+</svg>
